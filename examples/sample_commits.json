@@ -1,0 +1,77 @@
+[
+  {
+    "sha": "abc123def456",
+    "message": "Fix database connection timeout issue",
+    "author": "john@company.com",
+    "date": "2024-01-15T10:30:00",
+    "files_changed": [
+      "database/connection.py",
+      "database/postgres.py",
+      "config/database.yml"
+    ],
+    "additions": 25,
+    "deletions": 8,
+    "branch": "main",
+    "repo_url": "https://github.com/company/user-service"
+  },
+  {
+    "sha": "def789ghi012",
+    "message": "Add connection pooling to improve performance",
+    "author": "sarah@company.com",
+    "date": "2024-01-14T15:45:00",
+    "files_changed": [
+      "database/connection.py",
+      "database/pool.py",
+      "tests/test_connection.py"
+    ],
+    "additions": 45,
+    "deletions": 12,
+    "branch": "main",
+    "repo_url": "https://github.com/company/user-service"
+  },
+  {
+    "sha": "ghi345jkl678",
+    "message": "Update user authentication logic",
+    "author": "mike@company.com",
+    "date": "2024-01-13T09:15:00",
+    "files_changed": [
+      "auth/user_service.py",
+      "auth/middleware.py",
+      "tests/test_auth.py"
+    ],
+    "additions": 32,
+    "deletions": 15,
+    "branch": "main",
+    "repo_url": "https://github.com/company/user-service"
+  },
+  {
+    "sha": "jkl901mno234",
+    "message": "Fix memory leak in data processing",
+    "author": "lisa@company.com",
+    "date": "2024-01-12T14:20:00",
+    "files_changed": [
+      "services/data_processor.py",
+      "utils/memory_manager.py",
+      "config/processing.yml"
+    ],
+    "additions": 18,
+    "deletions": 22,
+    "branch": "main",
+    "repo_url": "https://github.com/company/user-service"
+  },
+  {
+    "sha": "mno567pqr890",
+    "message": "Add error handling for network timeouts",
+    "author": "david@company.com",
+    "date": "2024-01-11T11:30:00",
+    "files_changed": [
+      "network/client.py",
+      "network/retry.py",
+      "tests/test_network.py"
+    ],
+    "additions": 28,
+    "deletions": 5,
+    "branch": "main",
+    "repo_url": "https://github.com/company/user-service"
+  }
+] 
